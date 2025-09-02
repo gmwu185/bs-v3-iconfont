@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>a頁</title>
+
+	<!-- Bootstrap -->
+	<link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.2/css/bootstrap.min.css" rel="stylesheet">
+	<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+	<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+	<!--[if lt IE 9]>
+		<script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+		<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+	<![endif]-->
+</head>
+
+<body>
+	
+	<!--a頁面-->
+	<div class="container">
+	  <h1 class="text-center">Page-a</h1>
+    <ul id="myTabs" class="nav nav-tabs" role="tablist">
+      <li role="presentation" class="active">
+        <a href="#page-a-tab-1" id="page-a-tab-1-tab" role="tab" data-toggle="tab" aria-controls="page-a-tab-1" aria-expanded="true">page-a-tab-1</a>
+      </li>
+      <li role="presentation" class="">
+        <a href="#page-a-tab-2" role="tab" id="page-a-tab-2-tab" data-toggle="tab" aria-controls="page-a-tab-2" aria-expanded="false">page-a-tab-2</a>
+      </li>
+      <li role="presentation" class="dropdown">
+        <a href="#page-a-tab-3" role="tab" id="page-a-tab-3-tab" data-toggle="tab" aria-controls="page-a-tab-3">page-a-tab-3</a>
+      </li>
+    </ul>
+    <div id="myTabContent" class="tab-content">
+      <div role="tabpanel" class="tab-pane fade active in" id="page-a-tab-1" aria-labelledby="page-a-tab-1-tab">
+        <p>Raw denim you probably haven't heard of them jean shorts Austin. Nesciunt tofu stumptown aliqua, retro synth master cleanse. Mustache cliche tempor, williamsburg carles vegan helvetica. Reprehenderit butcher retro keffiyeh dreamcatcher synth. Cosby sweater eu banh mi, qui irure terry richardson ex squid. Aliquip placeat salvia cillum iphone. Seitan aliquip quis cardigan american apparel, butcher voluptate nisi qui.</p>
+        <a href="b.html?type=tab1" target="new" class="btn btn-default">to page-b tab-1</a>
+      </div>
+      <div role="tabpanel" class="tab-pane fade" id="page-a-tab-2" aria-labelledby="page-a-tab-2-tab">
+        <p>Food truck fixie locavore, accusamus mcsweeney's marfa nulla single-origin coffee squid. Exercitation +1 labore velit, blog sartorial PBR leggings next level wes anderson artisan four loko farm-to-table craft beer twee. Qui photo booth letterpress, commodo enim craft beer mlkshk aliquip jean shorts ullamco ad vinyl cillum PBR. Homo nostrud organic, assumenda labore aesthetic magna delectus mollit. Keytar helvetica VHS salvia yr, vero magna velit sapiente labore stumptown. Vegan fanny pack odio cillum wes anderson 8-bit, sustainable jean shorts beard ut DIY ethical culpa terry richardson biodiesel. Art party scenester stumptown, tumblr butcher vero sint qui sapiente accusamus tattooed echo park.</p>
+        <a href="b.html?type=tab2"  target="new"  class="btn btn-default">to page-b tab-2 </a>
+      </div>
+      <div role="tabpanel" class="tab-pane fade" id="page-a-tab-3" aria-labelledby="page-a-tab-3-tab">
+        <p>Etsy mixtape wayfarers, ethical wes anderson tofu before they sold out mcsweeney's organic lomo retro fanny pack lo-fi farm-to-table readymade. Messenger bag gentrify pitchfork tattooed craft beer, iphone skateboard locavore carles etsy salvia banksy hoodie helvetica. DIY synth PBR banksy irony. Leggings gentrify squid 8-bit cred pitchfork. Williamsburg banh mi whatever gluten-free, carles pitchfork biodiesel fixie etsy retro mlkshk vice blog. Scenester cred you probably haven't heard of them, vinyl craft beer blog stumptown. Pitchfork sustainable tofu synth chambray yr.</p>
+        <a href="b.html?type=tab3"  target="new"  class="btn btn-default">to page-b tab-3</a>
+      </div>
+    </div>
+	</div>
+
+	<!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+	<!-- Include all compiled plugins (below), or include individual files as needed -->
+	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.2/js/bootstrap.min.js"></script>
+	<script>
+	  $(function(){
+      //alert("jQuery run");
+	  });
+	  /*$(function () {
+      $('[data-toggle="popover"]').popover();
+      $('footer icons_community a').tooltip(options)
+    })*/
+	</script>
+</body>
+
+</html>

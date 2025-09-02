@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>b頁</title>
+
+	<!-- Bootstrap -->
+	<link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.2/css/bootstrap.min.css" rel="stylesheet">
+
+	<!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+	<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+	<!--[if lt IE 9]>
+		<script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+		<script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+	<![endif]-->
+</head>
+
+<body>
+  <!--b頁面-->
+  <div class="container">
+    <h1 class="text-center">Page-b</h1>
+
+    <!--Page-b-->
+    <ul class="nav nav-tabs" id="myTab">
+      <li role="presentation" class="active">
+        <a href="#tab1">page-b-tab1</a>
+      </li>
+      <li role="presentation">
+        <a href="#tab2">page-b-tab2</a>
+      </li>
+      <li role="presentation">
+        <a href="#tab3">page-b-tab3</a>
+      </li>
+    </ul>
+    <div class="tab-content">
+      <div role="tabpanel" class="tab-pane active" id="tab1">
+        <p>tab1 content</p>
+        <nav aria-label="...">
+          <ul class="pagination">
+            <li class="disabled">
+              <a href="#" aria-label="Previous">
+                <span aria-hidden="true">&lt;</span>
+              </a>
+            </li>
+            <li>
+              <a href="#">1 <span class="sr-only">(current)</span></a>
+            </li>
+            <li>
+              <a href="#">2</a>
+            </li>
+            <li>
+              <a href="#">3</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div role="tabpanel" class="tab-pane" id="tab2">
+        <p>tab2 content</p>
+        <nav aria-label="...">
+          <ul class="pagination">
+            <li class="disabled">
+              <a href="#" aria-label="Previous">
+                <span aria-hidden="true">&lt;</span>
+              </a>
+            </li>
+            <li>
+              <a href="#">1 <span class="sr-only">(current)</span></a>
+            </li>
+            <li>
+              <a href="#">2</a>
+            </li>
+            <li>
+              <a href="#">3</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div role="tabpanel" class="tab-pane" id="tab3">
+        <p>tab3 content</p>
+        <nav aria-label="...">
+          <ul class="pagination">
+            <li class="disabled">
+              <a href="#" aria-label="Previous">
+                <span aria-hidden="true">&lt;</span>
+              </a>
+            </li>
+            <li>
+              <a href="#">1 <span class="sr-only">(current)</span></a>
+            </li>
+            <li>
+              <a href="#">2</a>
+            </li>
+            <li>
+              <a href="#">3</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+    
+  </div>
+	<!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+	<!-- Include all compiled plugins (below), or include individual files as needed -->
+	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.2/js/bootstrap.min.js"></script>
+	
+	<script>
+    //標籤頁的點擊切換
+    $('#myTab a').click(function (e) {
+      e.preventDefault()
+      $(this).tab('show')
+    })
+    //判斷a頁面中是哪個tab標籤頁的more跳過來的
+    var ur=location.href;
+    // split() 方法用於把一個字符串分割成字符串數組，
+    // 第一次分割是將.split('?')[1]是將 "?" 的字串以陣列分開取出，
+    // 第二次 .split("=")[1] 是將 "=" 的字串以陣列分開取出。
+    var type=ur.split('?')[1].split("=")[1];
+    switch (type){
+      case 'tab1':
+        $('#myTab a[href="#tab1"]').tab('show')
+        break;
+      case 'tab2':
+        $('#myTab a[href="#tab2"]').tab('show')
+        break;
+      case 'tab3':
+        $('#myTab a[href="#tab3"]').tab('show')
+        break;
+    }
+	</script>
+</body>
+
+</html>

@@ -1,0 +1,1 @@
+// JavaScript Document$(function () {	$('[data-toggle="popover"]').popover()})
